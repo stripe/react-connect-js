@@ -1547,7 +1547,7 @@
 
 "@stripe/connect-js@3.4.12-preview.0":
   version "3.4.12-preview.0"
-  resolved "https://artifactory-content.stripe.build/artifactory/api/npm/npm/@stripe/connect-js/-/connect-js-3.4.12-preview.0.tgz#5824975e873af2afe03796e57c49b0b1d2af37e0"
+  resolved "https://registry.yarnpkg.com/@stripe/connect-js/-/connect-js-3.4.12-preview.0.tgz#5824975e873af2afe03796e57c49b0b1d2af37e0"
   integrity sha512-rLbkTlPI01FDy3PJ72h2K1nLznfXYnp/n75b7kdtvAmrC+tYsEtIjG6YGlAbrIMQapTsypJoiu1YHQ3ge2ybSg==
 
 "@tootallnate/once@2":
