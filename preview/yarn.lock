@@ -1545,10 +1545,10 @@
   dependencies:
     "@sinonjs/commons" "^3.0.0"
 
-"@stripe/connect-js@3.4.10-preview.0":
-  version "3.4.10-preview.0"
-  resolved "https://registry.yarnpkg.com/@stripe/connect-js/-/connect-js-3.4.10-preview.0.tgz#a9afe1a65e0b2c40657159e47f6e1b23a6a2f7b0"
-  integrity sha512-7q+n8RwpDBJcz9YWrTGzXfPvfFvgIDy2vgbK2MW6w3QlU7QB1sznv4/qXYGf70QfSBgNCPa+xSGMpOAEOTC7xw==
+"@stripe/connect-js@3.4.12-preview.0":
+  version "3.4.12-preview.0"
+  resolved "https://artifactory-content.stripe.build/artifactory/api/npm/npm/@stripe/connect-js/-/connect-js-3.4.12-preview.0.tgz#5824975e873af2afe03796e57c49b0b1d2af37e0"
+  integrity sha512-rLbkTlPI01FDy3PJ72h2K1nLznfXYnp/n75b7kdtvAmrC+tYsEtIjG6YGlAbrIMQapTsypJoiu1YHQ3ge2ybSg==
 
 "@tootallnate/once@2":
   version "2.0.1"
